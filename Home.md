@@ -4,7 +4,7 @@
 **[5. Distal regulatory activity](#Distal-regulatory-activity)**<br>
 
 
-## 4. EN‐TEx ATAC‐seq data: downstream analyses <a name="EN-TEx-ATAC-seq-data:-downstream-analyses"></a><br>
+## 4. EN-TEx ATAC-seq data: downstream analyses <a name="EN-TEx-ATAC-seq-data:-downstream-analyses"></a><br>
 
 ### Move to folder ATAC-seq, and create folders to store bigBed data files and peaks analyses files
 ```shell
