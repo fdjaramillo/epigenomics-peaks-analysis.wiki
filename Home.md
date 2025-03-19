@@ -1,6 +1,6 @@
 
 ## Table of Contents
-**[4. EN‐TEx ATAC‐seq data: downstream analyses](#EN-TEx-ATAC-seq-data:-downstream-analyses)**<br>
+**[4. EN-TEx ATAC-seq data: downstream analyses](#EN-TEx-ATAC-seq-data:-downstream-analyses)**<br>
 **[5. Distal regulatory activity](#Distal-regulatory-activity)**<br>
 
 
