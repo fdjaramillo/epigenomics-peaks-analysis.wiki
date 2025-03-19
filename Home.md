@@ -1,10 +1,10 @@
 
 ## Table of Contents
-**[4. EN‐TEx ATAC‐seq data: downstream analyses](#EN‐TEx-ATAC‐seq-data:-downstream-analyses)**<br>
+**[4. EN‐TEx ATAC‐seq data: downstream analyses](#EN-TEx-ATAC-seq-data:-downstream-analyses)**<br>
 **[5. Distal regulatory activity](#Distal-regulatory-activity)**<br>
 
 
-## 4. EN‐TEx ATAC‐seq data: downstream analyses <a name="EN‐TEx-ATAC‐seq-data:-downstream-analyses"></a><br>
+## 4. EN‐TEx ATAC‐seq data: downstream analyses <a name="EN-TEx-ATAC-seq-data:-downstream-analyses"></a><br>
 
 ### Move to folder ATAC-seq, and create folders to store bigBed data files and peaks analyses files
 ```shell
@@ -87,8 +87,6 @@ done
 
 
 ## 5. Distal regulatory activity <a name="Distal-regulatory-activity"></a><br>
-
-We will use previously generated ATAC-seq peaks as a starting point to build a catalogue of distal regulatory regions.
 
 ### 5.1. Create a folder regulatory_elements to store all subsequent results
 ```shell
